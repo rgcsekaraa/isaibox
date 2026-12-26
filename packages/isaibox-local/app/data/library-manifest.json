@@ -2,9 +2,9 @@
   "albums": 5033,
   "download_url": "https://github.com/rgcsekaraa/isaibox/releases/download/local-library/masstamilan.duckdb",
   "latest_song_updated_at": "2026-10-31 09:24:53.600841+00",
-  "sha256": "4d66247fa1a14066ea51cf815e7ba31ea92d7478ff5d000c00ebd3c82e660766",
-  "size": 1189359616,
+  "sha256": "83a055b74d96e0ae152f729ea007f8847fd5173a8f45730a336802eac67ca899",
+  "size": 1189097472,
   "songs": 29529,
-  "updated_at": "2026-12-25T06:45:04Z",
-  "version": "2026-12-25T06:45:04Z"
+  "updated_at": "2026-12-26T06:27:44Z",
+  "version": "2026-12-26T06:27:44Z"
 }
